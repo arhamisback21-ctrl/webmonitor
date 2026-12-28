@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "webmonitor",
+  "version": "1.1.0",
+  "name": "WebMonitor",
+  "description": "Placeable, resizable browser screens with direct typing.",
+  "environment": "*",
+  "mixins": ["webmonitor.client.mixins.json"],
+  "entrypoints": {
+    "main": ["com.webmonitor.WebMonitor"],
+    "client": ["com.webmonitor.client.WebMonitorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "mcef-modern": "*"
+  }
+}
